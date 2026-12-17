@@ -9,7 +9,15 @@ Shartflix, Atakh4n tarafından NodeLabs Software için geliştirilen, Flutter ta
 
 --- --- --- --- --- --- --- --- ---
 
-###EN / ENGLISH
+## Ekran Görüntüleri / Screenshots
+
+![Home screen](screenshots/home.png)
+
+![Login screen](screenshots/login.png)
+
+[Profile screen](screenshots/profile.png) · [Alternate profile screen](screenshots/profile2.png)
+
+### EN / ENGLISH
 
 🙏 Credit 🙏
 If you use this project in your own applications, demos, or repositories, please consider giving proper credit.
@@ -72,31 +80,10 @@ TMDB_IMAGE_BASE_URL=https://image.tmdb.org/t/p/w500
 ```
 
 
-## 📸 Ekran Görüntüleri / Screenshots
-### Ana Sayfa / Home Page
-![Home Screen](screenshots/home.png)
-
-
-### Profil Sayfası / Profile Page
-![Profile Page](screenshots/profile.png)
-
-
-### Profil Sayfası - 2 / Profile Page - 2
-![Profile Page2](screenshots/profile2.png)
-
-
-### Giriş Sayfası / Login Page
-![Login Screen](screenshots/login.png)
-
-
 ### 🔧 Kurulum Adımları | Installation
 ```bash
-git clone https://github.com/kullaniciadi/shartflix.git
+git clone https://github.com/Atakh4n/shartflix.git
 cd shartflix
 flutter pub get
 flutter run
-
----
-
-
-
+```
